@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GHOST STUDIO — mix, mastering, realizacja wokalu i produkcja muzyczna online. Profesjonalne brzmienie dla artystów." />
+  <meta name="keywords" content="mix mastering, mastering online, realizacja wokalu, studio nagraniowe, produkcja muzyczna, ghost studio" />
+  <title>GHOST STUDIO | Mix & Mastering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="header" id="top">
+    <nav class="nav">
+      <a class="logo" href="#top"><span>GHOST</span> STUDIO</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Otwórz menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#services">Usługi</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Cennik</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Mix • Mastering • Realizacja wokalu</p>
+          <h1>Brzmienie, które wyróżnia Twój utwór.</h1>
+          <p class="hero-text">Profesjonalna obróbka wokalu, mix, mastering i produkcja muzyczna dla artystów, którzy chcą brzmieć mocno, czysto i nowocześnie.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contact">Wyślij utwór</a>
+            <a class="btn ghost" href="#portfolio">Posłuchaj efektów</a>
+          </div>
+          <div class="stats">
+            <div><strong>24/7</strong><span>kontakt</span></div>
+            <div><strong>WAV</strong><span>jakość pro</span></div>
+            <div><strong>Online</strong><span>cała Polska</span></div>
+          </div>
+        </div>
+        <div class="hero-card reveal delay">
+          <div class="visualizer" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="track-card">
+            <p>NOW PLAYING</p>
+            <h3>Before / After Mix</h3>
+            <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Oferta</p>
+          <h2>Wszystko, czego potrzebuje Twój numer.</h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal"><span>🎚️</span><h3>Mix</h3><p>Balans, panorama, EQ, kompresja, efekty, przestrzeń i profesjonalne ułożenie całego utworu.</p></article>
+          <article class="card reveal"><span>🎧</span><h3>Mastering</h3><p>Finalny szlif, głośność streamingowa, szerokość stereo i przygotowanie pliku do publikacji.</p></article>
+          <article class="card reveal"><span>🎤</span><h3>Realizacja wokalu</h3><p>Nagranie, czyszczenie, strojenie, timing, adliby i kreatywne efekty wokalne.</p></article>
+          <article class="card reveal"><span>🎼</span><h3>Produkcja</h3><p>Beat, aranżacja, sound design i konsultacje przy budowaniu pełnego brzmienia utworu.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Dlaczego GHOST STUDIO?</p>
+          <h2>Nie tylko głośniej. Lepiej.</h2>
+          <p>Każdy numer traktowany jest indywidualnie — chodzi o klimat, emocje i energię, nie tylko o techniczne poprawki.</p>
+        </div>
+        <div class="features reveal delay">
+          <div>✓ Nowoczesne brzmienie</div>
+          <div>✓ Szybka realizacja</div>
+          <div>✓ Poprawki w cenie</div>
+          <div>✓ Pliki WAV/MP3</div>
+          <div>✓ Kontakt online</div>
+          <div>✓ Przygotowanie pod streaming</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Posłuchaj różnicy.</h2>
+          <p>Podmień poniższe przykłady na swoje pliki audio lub linki z SoundCloud/YouTube.</p>
+        </div>
+        <div class="player reveal">
+          <div class="player-top">
+            <div>
+              <p>DEMO</p>
+              <h3 id="trackTitle">After Master</h3>
+            </div>
+            <button class="play-btn" id="playBtn">▶</button>
+          </div>
+          <input type="range" id="progress" value="0" min="0" max="100" />
+          <div class="player-tabs">
+            <button class="tab active" data-title="After Master">After</button>
+            <button class="tab" data-title="Before Mix">Before</button>
+            <button class="tab" data-title="Vocal Edit">Vocal</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Cennik</p>
+          <h2>Prosto i konkretnie.</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal"><h3>Mastering</h3><p class="price">od 70 zł</p><ul><li>Finalna głośność</li><li>Streaming ready</li><li>WAV + MP3</li></ul><a href="#contact" class="btn ghost">Zamów</a></article>
+          <article class="price-card featured reveal"><div class="badge">Najczęściej wybierane</div><h3>Mix + Master</h3><p class="price">od 190 zł</p><ul><li>Pełny mix</li><li>Mastering</li><li>Poprawki w cenie</li></ul><a href="#contact" class="btn primary">Zamów</a></article>
+          <article class="price-card reveal"><h3>Realizacja / Produkcja</h3><p class="price">wycena</p><ul><li>Wokal</li><li>Beat</li><li>Aranżacja</li></ul><a href="#contact" class="btn ghost">Zapytaj</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="quote reveal">“Brzmienie na poziomie dużych wytwórni. Wokal usiadł idealnie.”</div>
+        <div class="quote reveal delay">“Szybki kontakt, konkretny mix i mocny master. Polecam.”</div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Kontakt</p>
+          <h2>Wyślij materiał do wyceny.</h2>
+          <p>Opisz utwór, podaj gatunek, czego potrzebujesz i wklej link do plików WAV/stemów.</p>
+          <div class="contact-links">
+            <a href="mailto:twojemail@example.com">twojemail@example.com</a>
+            <a href="https://instagram.com/ghoststudio" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://wa.me/48123456789" target="_blank" rel="noreferrer">WhatsApp</a>
+          </div>
+        </div>
+        <form class="contact-form reveal delay" action="mailto:twojemail@example.com" method="post" enctype="text/plain">
+          <label>Imię / ksywa<input type="text" name="name" placeholder="np. Ghost" required></label>
+          <label>E-mail<input type="email" name="email" placeholder="twoj@email.pl" required></label>
+          <label>Usługa<select name="service"><option>Mix + Mastering</option><option>Mastering</option><option>Realizacja wokalu</option><option>Produkcja</option></select></label>
+          <label>Wiadomość<textarea name="message" rows="5" placeholder="Wklej link do plików i opisz projekt..." required></textarea></label>
+          <button class="btn primary" type="submit">Wyślij wiadomość</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> GHOST STUDIO. Mix • Mastering • Realizacja.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
